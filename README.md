@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="assets/Darkness.png" width="800" alt="Darkness banner" />
-
-<div align="center">
-
-# `0x4bdou`
+# `0xnutzern4me`
 
 **Computer Science Student | Cybersecurity Enthusiast**
 
@@ -22,7 +18,7 @@
 
 ## About me
 
-I'm pursuing a **Bachelor's degree in Computer Science** and currently based in **France**, with a strong interest in **cybersecurity, penetration testing, and offensive security**.
+I'm pursuing a **Bachelor's degree in Computer Science**, with a strong interest in **cybersecurity, penetration testing, and offensive security**.
 
 I'm currently developing my skills in Linux, networking, web security, and ethical hacking through hands-on labs, CTFs, and personal projects.
 
