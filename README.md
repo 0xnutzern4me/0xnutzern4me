@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/Darkness.png" width="100%" alt="Darkness banner" /></div>
+<img src="assets/Darkness.png" width="800" alt="Darkness banner" />
 
 <div align="center">
 
